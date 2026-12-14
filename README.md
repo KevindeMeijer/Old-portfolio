@@ -1,5 +1,3 @@
 ## Portfolio 
 
-This repository is hosted with Github Pages to showcase my portfolio.
-
-You can find it via the following [link](https://kevindemeijer.github.io/KevindeMeijer/).
+This was my old portfolio site, I'm in the process of updating it, so this one is no longer available hosted online.
